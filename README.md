@@ -24,13 +24,13 @@ It uses a parameterized clock divider and sequential logic to track time.
 ---
 
 ## 📊 Output Waveform
-![Waveform](waveform.png)
+have mentioned in respiratory
 
 ---
 
 ## 📂 Files
-- `design.sv` → Clock design  
-- `testbench.sv` → Verification testbench  
+- `design.sv.txt` → Clock design  
+- `testbench.sv.txt` → Verification testbench  
 
 ---
 
